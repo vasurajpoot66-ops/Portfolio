@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>वासु सिंह राजपूत - पोर्टफ़ोलियो</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+            display: flex;
+            min-height: 100vh;
+        }
+        aside {
+            background-color: #0f172a;
+            color: white;
+            width: 240px;
+            padding: 2rem;
+            position: fixed;
+            height: 100%;
+        }
+        aside h2 {
+            color: #38bdf8;
+            margin-bottom: 1.5rem;
+            font-size: 1.4rem;
+            border-bottom: 2px solid #334155;
+            padding-bottom: 0.5rem;
+        }
+        aside nav ul {
+            list-style: none;
+        }
+        aside nav ul li {
+            margin-bottom: 1rem;
+        }
+        aside nav ul li a {
+            color: #cbd5e1;
+            text-decoration: none;
+            font-size: 1.05rem;
+            transition: color 0.3s;
+            display: block;
+        }
+        aside nav ul li a:hover {
+            color: #38bdf8;
+        }
+        main {
+            margin-left: 240px;
+            padding: 3rem;
+            flex-grow: 1;
+            max-width: 1100px;
+        }
+        .header-banner {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+            margin-bottom: 2.5rem;
+            border-left: 5px solid #2563eb;
+        }
+        .header-banner h1 {
+            color: #0f172a;
+            font-size: 2rem;
+            margin-bottom: 0.4rem;
+        }
+        .header-banner p {
+            color: #475569;
+            font-size: 1rem;
+        }
+        section {
+            margin-bottom: 2.5rem;
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+        }
+        section h2 {
+            margin-bottom: 1.2rem;
+            color: #0f172a;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+            font-size: 1.4rem;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1rem;
+            list-style: none;
+        }
+        .skills-grid li {
+            background-color: #f8fafc;
+            padding: 1rem;
+            border-radius: 6px;
+            border-left: 4px solid #38bdf8;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+            font-size: 0.95rem;
+        }
+        .card {
+            background-color: #f8fafc;
+            padding: 1.2rem;
+            border-radius: 6px;
+            border-left: 4px solid #2563eb;
+            margin-bottom: 1rem;
+        }
+        .card h3 {
+            color: #2563eb;
+            margin-bottom: 0.4rem;
+            font-size: 1.15rem;
+        }
+        .card p {
+            color: #475569;
+            font-size: 0.95rem;
+        }
+        .special-list {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+        }
+        .special-list li {
+            background-color: #f0f9ff;
+            padding: 1rem 1.2rem;
+            border-radius: 6px;
+            border: 1px solid #bae6fd;
+            font-size: 0.95rem;
+            color: #0f172a;
+        }
+        .contact-item {
+            margin-top: 0.8rem;
+            font-size: 1.05rem;
+        }
+        a.contact-link {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        a.contact-link:hover {
+            text-decoration: underline;
+        }
+
+        /* मोबाइल और टैबलेट के लिए रेस्पॉन्सिव डिज़ाइन */
+        @media (max-width: 768px) {
+            body {
+                flex-direction: column;
+            }
+            aside {
+                position: static;
+                width: 100%;
+                height: auto;
+                padding: 1.5rem;
+            }
+            aside nav ul {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+            aside nav ul li {
+                margin-bottom: 0;
+            }
+            main {
+                margin-left: 0;
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <aside>
+        <h2>नेविगेशन</h2>
+        <nav>
+            <ul>
+                <li><a href="#about">मेरे बारे में</a></li>
+                <li><a href="#skills">मेरी स्किल्स</a></li>
+                <li><a href="#projects">मेरे प्रोजेक्ट्स</a></li>
+                <li><a href="#special">विशेष खूबियां और सीख</a></li>
+                <li><a href="#education">शिक्षा और प्रमाण-पत्र</a></li>
+                <li><a href="#contact">संपर्क करें</a></li>
+            </ul>
+        </nav>
+    </aside>
+
+    <main>
+        <div class="header-banner">
+            <h1>नमस्ते, मैं वासु सिंह राजपूत हूँ।</h1>
+            <p><strong>स्थान:</strong> पाटन, जबलपुर, मध्य प्रदेश</p>
+        </div>
+
+        <section id="about">
+            <h2>मेरे बारे में</h2>
+            <p>मैं एक फ्रंट-एंड वेब डेवलपर हूँ, जो यूज़र-फ्रेंडली, रेस्पॉन्सिव और आधुनिक वेबसाइट्स बनाने पर काम कर रहा हूँ। मैं नियमित अभ्यास, नई चीज़ें सीखने और व्यावहारिक टूल्स बनाने में विश्वास रखता हूँ।</p>
+        </section>
+
+        <section id="skills">
+            <h2>मेरी स्किल्स</h2>
+            <ul class="skills-grid">
+                <li><strong>HTML:</strong> वेबसाइट का व्यवस्थित ढांचा तैयार करना</li>
+                <li><strong>CSS:</strong> वेबसाइट को आकर्षक डिज़ाइन और स्टाइल देना</li>
+                <li><strong>JavaScript:</strong> वेब पेजों को इंटरैक्टिव बनाने की बुनियादी समझ</li>
+                <li><strong>Python:</strong> प्रोग्रामिंग और कोडिंग अभ्यास की बुनियादी समझ</li>
+                <li><strong>रेस्पॉन्सिव डिज़ाइन:</strong> मोबाइल और लैपटॉप दोनों के अनुकूल लेआउट</li>
+                <li><strong>प्रॉब्लम सॉल्विंग:</strong> लॉजिकल थिंकिंग और कोड की कमियां सुधारना</li>
+                <li><strong>लर्निंग एबिलिटी:</strong> नई तकनीकों और कॉन्सेप्ट्स को तेज़ी से समझना</li>
+                <li><strong>कंप्यूटर स्किल्स:</strong> बेसिक टूल्स, फ़ाइल मैनेजमेंट और टाइपिंग का अच्छा ज्ञान</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>मेरे प्रोजेक्ट्स</h2>
+            <div class="card">
+                <h3>खर्च जोड़ें (Expense Tracker)</h3>
+                <p>दैनिक खर्चों को ट्रैक और मैनेज करने के लिए बनाया गया वेब एप्लिकेशन।</p>
+            </div>
+            <div class="card">
+                <h3>टास्क प्लानर ऐप (Task Planner App)</h3>
+                <p>दैनिक कामों और योजनाओं को व्यवस्थित रूप से प्लान और ट्रैक करने के लिए बनाया गया वेब प्रोजेक्ट।</p>
+            </div>
+            <div class="card">
+                <h3>टू-डू लिस्ट (To-Do App)</h3>
+                <p>रोज़मर्रा के कामों की सूची बनाने और मैनेज करने के लिए तैयार किया गया वेब पेज (`todo.html`)[cite: 3]।</p>
+            </div>
+        </section>
+
+        <section id="special">
+            <h2>विशेष खूबियां, लर्निंग और प्रॉब्लम सॉल्विंग</h2>
+            <ul class="special-list">
+                <li><strong>व्यावहारिक निर्माण (Hands-on Building):</strong> केवल पढ़ने के बजाय खुद कोड लिखकर और चलाकर चीज़ें सीखना और सुधारना।</li>
+                <li><strong>निरंतर सीखने की आदत (Continuous Learning):</strong> वेब डेवलपमेंट और प्रोग्रामिंग के नए विषयों को चरणबद्ध तरीके से सीखना।</li>
+                <li><strong>समस्या समाधान (Problem Solving):</strong> किसी भी त्रुटि या लॉजिक को शांत मन से समझकर हल निकालना।</li>
+                <li><strong>अनुशासन और स्पष्टता:</strong> काम को व्यवस्थित तरीके से पूरा करने और सरल, साफ़ समाधान तैयार करने की क्षमता।</li>
+            </ul>
+        </section>
+
+        <section id="education">
+            <h2>शिक्षा और प्रमाण-पत्र</h2>
+            <div class="card">
+                <h3>12वीं कक्षा (भौतिकी, रसायन और गणित - PCM)</h3>
+                <p>उत्तीर्ण वर्ष: 2019</p>
+            </div>
+            <div class="card">
+                <h3>वेब डेवलपमेंट, Python और कंप्यूटर प्रशिक्षण</h3>
+                <p>HTML, CSS, JavaScript, Python और कंप्यूटर बेसिक्स का व्यावहारिक अभ्यास</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>संपर्क करें</h2>
+            <p>मुझसे जुड़ने या किसी अवसर पर बात करने के लिए संपर्क करें:</p>
+            <p class="contact-item">📧 ईमेल: <a href="mailto:vasurajpoot66@gmail.com" class="contact-link">vasurajpoot66@gmail.com</a></p>
+            <p class="contact-item">📞 फ़ोन: <a href="tel:+919109595544" class="contact-link">+91 91095 95544</a></p>
+        </section>
+    </main>
+
+</body>
+</html>
